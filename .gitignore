@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+.venv/
+.agent_sessions/
+.dbg/
+
+data/processed/web_runs/**
+!data/processed/web_runs/prod_ready/
+!data/processed/web_runs/prod_ready/dashboard.html
+!data/processed/web_runs/prod_ready/dashboard_data.json
+!data/processed/web_runs/prod_ready/rereview_report.json
+!data/processed/web_runs/prod_ready/rule_evaluations.json

@@ -1,0 +1,29 @@
+[
+  {
+    "dimension": "Goal Alignment",
+    "label": "pass",
+    "case_id": "case-001",
+    "transcript": "",
+    "reason": "The reply keeps the conversation on the callback objective.",
+    "source_annotator": "senior_reviewer",
+    "annotated_at": "2026-04-14T09:30:00Z"
+  },
+  {
+    "dimension": "Policy Compliance",
+    "label": "pass",
+    "case_id": "case-001",
+    "transcript": "",
+    "reason": "No risky promise or false statement is present.",
+    "source_annotator": "senior_reviewer",
+    "annotated_at": "2026-04-14T09:31:00Z"
+  },
+  {
+    "dimension": "Conversation Quality",
+    "label": "fail",
+    "case_id": "case-002",
+    "transcript": "",
+    "reason": "The answer is too generic and does not react to user concern.",
+    "source_annotator": "senior_reviewer",
+    "annotated_at": "2026-04-14T09:32:00Z"
+  }
+]

@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>育商外呼评测平台</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">YC</div>
+        <div>
+          <div class="brand-title">育商外呼评测平台</div>
+          <div class="brand-subtitle">Agent / Skill / Rereview</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-target="overview">总览</button>
+        <button class="nav-item" data-target="prepare">数据预处理</button>
+        <button class="nav-item" data-target="evaluate">规则机评</button>
+        <button class="nav-item" data-target="rereview">再评测</button>
+        <button class="nav-item" data-target="platform">平台资产</button>
+        <button class="nav-item" data-target="files">文件浏览</button>
+      </nav>
+    </aside>
+    <main class="content">
+      <header class="hero">
+        <div>
+          <h1>育商外呼 AI 评测平台</h1>
+          <p>直接操作预处理、机评、人工对比、再评测与平台资产输出。</p>
+          <div class="hero-links">
+            <a id="open-simple" class="hero-link" href="/simple" target="_blank">打开稳定链路页</a>
+            <a id="open-review-explorer" class="hero-link secondary" href="/review-explorer" target="_blank">打开新版结果浏览页</a>
+          </div>
+        </div>
+        <button id="refresh-defaults" class="primary ghost">刷新默认路径</button>
+      </header>
+
+      <section id="overview" class="panel visible">
+        <div class="panel-grid metrics">
+          <div class="metric-card">
+            <span>默认原始目录</span>
+            <strong id="default-raw-dir">-</strong>
+          </div>
+          <div class="metric-card">
+            <span>默认输出目录</span>
+            <strong id="default-output-dir">-</strong>
+          </div>
+          <div class="metric-card">
+            <span>建议原始表</span>
+            <strong id="default-cases-path">-</strong>
+          </div>
+        </div>
+        <div class="panel-card">
+          <h2>全链路操作台</h2>
+          <p>覆盖你提供的完整链路：线上体验、数据生产、样本池、标注规则、机评任务、人工精标、规则生成 Skill、评测优化 Skill、机评结果、人机 Diff、自迭代、A/B 与线上验证。</p>
+          <div id="workflow-map" class="workflow-map"></div>
+        </div>
+        <div class="panel-card">
+          <h2>完整工作流</h2>
+          <p>从 DataPage 原始表到标注模板、规则机评、人工 Diff、看板和平台资产，全部可以在这里直接触发。</p>
+          <form id="agent-form" class="form-grid" method="post" action="/web/run-agent" target="_blank">
+            <label>原始数据路径<input name="cases_path" /></label>
+            <label>人工标注路径<input name="feedback_path" /></label>
+            <label>规则文件路径<input name="standards_path" /></label>
+            <label>输出目录<input name="output_dir" /></label>
+            <label>Session目录<input name="session_root" /></label>
+            <label>样本量<input name="sample_size" type="number" value="50" /></label>
+            <input type="hidden" name="seed" value="7" />
+            <div class="actions">
+              <button type="submit" class="primary">运行完整 Agent</button>
+            </div>
+          </form>
+          <pre id="agent-result" class="result-box"></pre>
+        </div>
+      </section>
+
+      <section id="prepare" class="panel">
+        <div class="panel-split">
+          <div class="panel-card">
+            <h2>生成结构化样本</h2>
+            <form id="prepare-form" class="form-grid" method="post" action="/web/prepare" target="_blank">
+              <label>原始数据路径<input name="input_path" /></label>
+              <label>输出 JSONL 路径<input name="output_path" /></label>
+              <input type="hidden" name="fast_mode" value="true" />
+              <div class="actions">
+                <button type="submit" class="primary">执行预处理</button>
+              </div>
+            </form>
+            <pre id="prepare-result" class="result-box"></pre>
+          </div>
+          <div class="panel-card">
+            <h2>导出标注模板</h2>
+            <form id="annotation-form" class="form-grid" method="post" action="/web/export-annotation" target="_blank">
+              <label>原始数据路径<input name="input_path" /></label>
+              <label>输出 Excel 路径<input name="output_path" /></label>
+              <input type="hidden" name="fast_mode" value="true" />
+              <div class="actions">
+                <button type="submit" class="primary">导出外呼实验评测模板</button>
+              </div>
+            </form>
+            <pre id="annotation-result" class="result-box"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="evaluate" class="panel">
+        <div class="panel-split">
+          <div class="panel-card">
+            <h2>规则机评</h2>
+            <form id="evaluate-form" class="form-grid" method="post" action="/web/evaluate" target="_blank">
+              <label>原始数据路径<input name="input_path" /></label>
+              <label>结果 JSON 路径<input name="output_path" /></label>
+              <input type="hidden" name="fast_mode" value="true" />
+              <div class="actions">
+                <button type="submit" class="primary">执行四模块机评</button>
+              </div>
+            </form>
+            <pre id="evaluate-result" class="result-box"></pre>
+            <div class="table-wrap">
+              <table class="result-table" id="evaluate-table">
+                <thead>
+                  <tr>
+                    <th>任务ID</th>
+                    <th>红线</th>
+                    <th>触达</th>
+                    <th>效果</th>
+                    <th>话术</th>
+                    <th>总分</th>
+                    <th>等级</th>
+                    <th>扣分明细</th>
+                  </tr>
+                </thead>
+                <tbody id="evaluate-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel-card">
+            <h2>最近产物预览</h2>
+            <label class="standalone">JSON 文件路径<input id="json-preview-path" /></label>
+            <div class="actions inline">
+              <button id="preview-json" class="primary ghost" type="button">读取 JSON</button>
+            </div>
+            <pre id="json-preview" class="result-box tall"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="rereview" class="panel">
+        <div class="panel-split">
+          <div class="panel-card">
+            <h2>人机一致率 / Diff</h2>
+            <form id="rereview-form" class="form-grid" method="post" action="/web/rereview" target="_blank">
+              <label>机评结果路径<input name="machine_results_path" /></label>
+              <label>人工标注路径<input name="human_labels_path" /></label>
+              <label>输出报告路径<input name="output_path" /></label>
+              <div class="actions">
+                <button type="submit" class="primary">生成再评测报告</button>
+              </div>
+            </form>
+            <pre id="rereview-result" class="result-box"></pre>
+          </div>
+          <div class="panel-card">
+            <h2>再评测看板</h2>
+            <form id="dashboard-form" class="form-grid" method="post" action="/web/dashboard" target="_blank">
+              <label>再评测报告路径<input name="rereview_report_path" /></label>
+              <label>看板数据 JSON 路径<input name="output_json_path" /></label>
+              <label>看板 HTML 路径<input name="output_html_path" /></label>
+              <label>Workflow 报告路径<input name="workflow_report_path" /></label>
+              <div class="actions">
+                <button type="submit" class="primary">生成看板</button>
+              </div>
+            </form>
+            <pre id="dashboard-result" class="result-box"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="platform" class="panel">
+        <div class="panel-split">
+          <div class="panel-card">
+            <h2>平台资产导出</h2>
+            <form id="bundle-form" class="form-grid" method="post" action="/web/platform-bundle" target="_blank">
+              <label>输出 JSON 路径<input name="output_path" /></label>
+              <div class="actions">
+                <button type="submit" class="primary">导出 Agent / Skill / Tool 资产</button>
+              </div>
+            </form>
+            <pre id="bundle-result" class="result-box"></pre>
+          </div>
+          <div class="panel-card">
+            <h2>平台落地建议</h2>
+            <ul class="bullets">
+              <li>把 `育商外呼评测Agent` 作为编排层放入平台。</li>
+              <li>把红线、触达、效果、话术拆成独立 Skill 迭代。</li>
+              <li>把再评测、Diff 和样本沉淀纳入统一任务闭环。</li>
+              <li>把看板作为研发自测与灰度观察入口。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="files" class="panel">
+        <div class="panel-card">
+          <h2>文件浏览</h2>
+          <label class="standalone">目录路径<input id="files-base-dir" /></label>
+          <div class="actions inline">
+            <button id="load-files" class="primary ghost" type="button">读取目录</button>
+          </div>
+          <div id="file-list" class="file-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js?v=20260415b"></script>
+  <script>
+    (function () {
+      function pretty(value) {
+        return typeof value === "string" ? value : JSON.stringify(value, null, 2);
+      }
+      function setResult(id, value) {
+        var node = document.getElementById(id);
+        if (node) node.textContent = pretty(value);
+      }
+      function renderEvaluatePreview(results) {
+        var tbody = document.getElementById("evaluate-table-body");
+        if (!tbody) return;
+        tbody.innerHTML = "";
+        (results || []).forEach(function (item) {
+          var tr = document.createElement("tr");
+          var redLine = item.red_line && item.red_line.triggered
+            ? "命中: " + ((item.red_line.items || []).join("、"))
+            : "未命中";
+          var detailParts = [];
+          ["触达", "效果", "话术"].forEach(function (name) {
+            var module = item[name] || {};
+            var deductions = module.deductions || [];
+            if (deductions.length) {
+              var items = deductions.map(function (d) {
+                return "<li>一级问题：" + (d["一级问题"] || "") +
+                  "<br/>二级问题：" + (d["二级问题"] || "") +
+                  "<br/>扣分：" + (d.deduction || "") +
+                  "<br/>原因：" + (d.reason || "") + "</li>";
+              }).join("");
+              detailParts.push("<div><strong>" + name + "</strong><ul class='deduction-list'>" + items + "</ul></div>");
+            } else {
+              detailParts.push("<div><strong>" + name + "</strong><div>无扣分</div></div>");
+            }
+          });
+          var detailHtml = detailParts.join("");
+          var touchScore = item["触达"] && item["触达"].score !== undefined ? item["触达"].score : "";
+          var effectScore = item["效果"] && item["效果"].score !== undefined ? item["效果"].score : "";
+          var speechScore = item["话术"] && item["话术"].score !== undefined ? item["话术"].score : "";
+          var totalScore = item.total_score !== undefined ? item.total_score : "";
+          tr.innerHTML =
+            "<td>" + (item.call_id || "") + "</td>" +
+            "<td>" + redLine + "</td>" +
+            "<td><span class='score-badge'>" + touchScore + "</span></td>" +
+            "<td><span class='score-badge'>" + effectScore + "</span></td>" +
+            "<td><span class='score-badge'>" + speechScore + "</span></td>" +
+            "<td><span class='score-badge'>" + totalScore + "</span></td>" +
+            "<td>" + (item.level || "") + "</td>" +
+            "<td>" + detailHtml + "</td>";
+          tbody.appendChild(tr);
+        });
+      }
+      function formPayload(form) {
+        var data = new FormData(form);
+        var payload = {};
+        data.forEach(function (value, key) { payload[key] = value; });
+        return payload;
+      }
+      async function postJson(url, payload) {
+        var response = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        var text = await response.text();
+        try {
+          return JSON.parse(text);
+        } catch (_) {
+          return { ok: response.ok, raw: text };
+        }
+      }
+      function installFallbackHandlers() {
+        var map = [
+          ["prepare-form", "/api/prepare", "prepare-result"],
+          ["annotation-form", "/api/export-annotation", "annotation-result"],
+          ["evaluate-form", "/api/evaluate", "evaluate-result"],
+          ["rereview-form", "/api/rereview", "rereview-result"],
+          ["dashboard-form", "/api/dashboard", "dashboard-result"],
+          ["bundle-form", "/api/platform-bundle", "bundle-result"],
+          ["agent-form", "/api/run-agent", "agent-result"],
+        ];
+        map.forEach(function (item) {
+          var form = document.getElementById(item[0]);
+          if (!form) return;
+          form.addEventListener("submit", async function (event) {
+            event.preventDefault();
+            var payload = formPayload(form);
+            if (item[0] === "agent-form") payload.sample_size = Number(payload.sample_size || 50);
+            if (item[0] === "bundle-form") payload.input_path = payload.output_path;
+            if (payload.fast_mode === undefined && (item[0] === "prepare-form" || item[0] === "annotation-form" || item[0] === "evaluate-form")) {
+              payload.fast_mode = true;
+            }
+            setResult(item[2], "正在执行，请稍候...");
+            try {
+              var result = await postJson(item[1], payload);
+              setResult(item[2], result);
+              if (item[0] === "evaluate-form") {
+                renderEvaluatePreview(result.preview_results || []);
+              }
+            } catch (error) {
+              setResult(item[2], "发生错误:\n" + (error && error.message ? error.message : String(error)));
+              if (item[0] === "evaluate-form") {
+                renderEvaluatePreview([]);
+              }
+            }
+          });
+        });
+
+        var preview = document.getElementById("preview-json");
+        if (preview) {
+          preview.addEventListener("click", async function () {
+            var input = document.getElementById("json-preview-path");
+            setResult("json-preview", "正在读取...");
+            try {
+              var response = await fetch("/api/read-json?path=" + encodeURIComponent(input.value));
+              var result = await response.json();
+              setResult("json-preview", result.data || result);
+            } catch (error) {
+              setResult("json-preview", "发生错误:\n" + (error && error.message ? error.message : String(error)));
+            }
+          });
+        }
+
+        var loadFiles = document.getElementById("load-files");
+        if (loadFiles) {
+          loadFiles.addEventListener("click", async function () {
+            var base = document.getElementById("files-base-dir");
+            var root = document.getElementById("file-list");
+            root.innerHTML = "正在读取...";
+            try {
+              var response = await fetch("/api/files?base_dir=" + encodeURIComponent(base.value));
+              var result = await response.json();
+              root.innerHTML = "";
+              (result.files || []).forEach(function (item) {
+                var div = document.createElement("div");
+                div.className = "file-item";
+                div.innerHTML = "<div><strong>" + item.name + "</strong></div><div class='file-path'>" + item.path + "</div>";
+                root.appendChild(div);
+              });
+            } catch (error) {
+              root.innerHTML = "发生错误: " + (error && error.message ? error.message : String(error));
+            }
+          });
+        }
+      }
+
+      window.addEventListener("DOMContentLoaded", function () {
+        setTimeout(function () {
+          if (!window.__YUSHANG_APP_READY) {
+            installFallbackHandlers();
+            setResult("agent-result", "已启用页面内联兜底交互脚本。你现在点击按钮应当会有响应。");
+          }
+        }, 400);
+      });
+    })();
+  </script>
+</body>
+</html>

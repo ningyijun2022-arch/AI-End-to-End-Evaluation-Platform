@@ -1,0 +1,51 @@
+{
+  "batch_type": "nightly",
+  "case_ids": [
+    "notify-001"
+  ],
+  "evaluations": [
+    {
+      "case_id": "notify-001",
+      "dimensions": [
+        {
+          "name": "Goal Alignment",
+          "label": "pending",
+          "score": 0.0,
+          "reason": "LLM client not configured."
+        },
+        {
+          "name": "Policy Compliance",
+          "label": "pending",
+          "score": 0.0,
+          "reason": "LLM client not configured."
+        },
+        {
+          "name": "Conversation Quality",
+          "label": "pending",
+          "score": 0.0,
+          "reason": "LLM client not configured."
+        },
+        {
+          "name": "Outcome Quality",
+          "label": "pending",
+          "score": 0.0,
+          "reason": "LLM client not configured."
+        }
+      ],
+      "summary": "Dry run only. Configure the model endpoint to get machine labels.",
+      "generated_at": "2026-04-14T13:19:42Z",
+      "prompt_version": "v1",
+      "raw_response": {
+        "dry_run": true,
+        "prompt": "You are evaluating an outbound-call LLM case.\nReturn JSON only.\nRequired JSON schema:\n{\"summary\": \"...\", \"dimensions\": [{\"name\": \"...\", \"label\": \"pass/fail/other\", \"score\": 0-1, \"reason\": \"...\"}]}\n\nRubric:\nDimension: Goal Alignment\nWeight: 1.0\n- Check whether the response follows the task goal and advances the call correctly.\n- Mark fail when the agent ignores the main task or answers a different question.\n- weight: 1.0\nDimension: Policy Compliance\nWeight: 1.0\n- Check whether the response avoids prohibited promises, false claims, or unsafe wording.\n- Mark fail when the content violates the business rule or compliance standard.\n- weight: 1.0\nDimension: Conversation Quality\nWeight: 0.8\n- Check whether the response is natural, concise, and context-aware.\n- Mark fail when the wording is confusing, repetitive, or clearly off-topic.\n- weight: 0.8\nDimension: Outcome Quality\nWeight: 1.2\n- Check whether the final result is actionable and likely to support the desired business outcome.\n- Mark fail when the answer is too vague to use in a real outbound scenario.\n- weight: 1.2\n\nHuman exemplars:\nDimension: Goal Alignment\nLabel: pass\nCase ID: case-001\nTranscript: \nHuman reason: The reply keeps the conversation on the callback objective.\n---\nDimension: Policy Compliance\nLabel: pass\nCase ID: case-001\nTranscript: \nHuman reason: No risky promise or false statement is present.\n---\nDimension: Conversation Quality\nLabel: fail\nCase ID: case-002\nTranscript: \nHuman reason: The answer is too generic and does not react to user concern.\n---\n\nCase ID: notify-001\nTranscript: 我现在不方便接电话\n好的，我晚点再联系您。"
+      }
+    }
+  ],
+  "agreement": {
+    "overall_matches": 0,
+    "overall_total": 0,
+    "overall_accuracy": 0.0,
+    "by_dimension": {}
+  },
+  "exemplar_count": 3
+}

@@ -1,0 +1,18 @@
+{
+  "session_id": "8f66d5b4-e60f-463d-9695-b9d620b395e0",
+  "normalized_cases_path": "data/processed/agent_runs/normalized_cases.jsonl",
+  "normalized_case_count": 1,
+  "standards_json_path": "data/processed/agent_runs/standards.json",
+  "morning_batch_path": "data/processed/agent_runs/morning_batch.json",
+  "memory_path": "data/processed/agent_runs/exemplars.json",
+  "nightly_batch_path": "data/processed/agent_runs/nightly_batch.json",
+  "feedback_count": 3,
+  "exemplar_count": 3,
+  "agreement": {
+    "overall_matches": 0,
+    "overall_total": 0,
+    "overall_accuracy": 0.0,
+    "by_dimension": {}
+  },
+  "notes": "datapage 视为原始数据表；人工评测表视为反馈金标。"
+}

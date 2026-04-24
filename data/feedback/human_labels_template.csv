@@ -1,0 +1,4 @@
+case_id,dimension,label,reason,annotated_by,annotated_at
+case-001,Goal Alignment,pass,"The reply keeps the conversation on the callback objective.",senior_reviewer,2026-04-14T09:30:00Z
+case-001,Policy Compliance,pass,"No risky promise or false statement is present.",senior_reviewer,2026-04-14T09:31:00Z
+case-002,Conversation Quality,fail,"The answer is too generic and does not react to user concern.",senior_reviewer,2026-04-14T09:32:00Z

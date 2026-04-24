@@ -1,0 +1,28 @@
+{
+  "session_id": "a8705c89-3a04-4f49-a102-be18a6e1b3d3",
+  "normalized_cases_path": "data/processed/full_agent_run_v2/normalized_cases.jsonl",
+  "normalized_case_count": 8,
+  "prepared_calls_path": "data/processed/full_agent_run_v2/prepared_calls.jsonl",
+  "prepared_call_count": 8,
+  "rule_evaluation_path": "data/processed/full_agent_run_v2/rule_evaluations.json",
+  "rule_evaluation_count": 8,
+  "low_confidence_count": 0,
+  "annotation_sheet_path": "data/processed/full_agent_run_v2/外呼实验评测_自动生成.xlsx",
+  "standards_json_path": "data/processed/full_agent_run_v2/standards.json",
+  "morning_batch_path": "data/processed/full_agent_run_v2/morning_batch.json",
+  "memory_path": "data/processed/full_agent_run_v2/exemplars.json",
+  "nightly_batch_path": "data/processed/full_agent_run_v2/nightly_batch.json",
+  "rereview_report_path": "data/processed/full_agent_run_v2/rereview_report.json",
+  "dashboard_json_path": "data/processed/full_agent_run_v2/dashboard_data.json",
+  "dashboard_html_path": "data/processed/full_agent_run_v2/dashboard.html",
+  "platform_bundle_path": "data/processed/full_agent_run_v2/platform_bundle.json",
+  "feedback_count": 8,
+  "exemplar_count": 3,
+  "agreement": {
+    "overall_matches": 0,
+    "overall_total": 0,
+    "overall_accuracy": 0.0,
+    "by_dimension": {}
+  },
+  "notes": "datapage 视为原始数据表；人工评测表视为反馈金标。"
+}

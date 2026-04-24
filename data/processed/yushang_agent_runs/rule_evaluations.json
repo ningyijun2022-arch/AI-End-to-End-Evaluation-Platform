@@ -1,0 +1,49 @@
+[
+  {
+    "call_id": "7625969500365701147",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.73,
+      "deductions": []
+    },
+    "效果": {
+      "score": 2,
+      "confidence": 0.75,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "权益与痛点不匹配",
+          "deduction": -5,
+          "reason": "行动建议与诊断摘要之间缺少明显关联。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 5,
+      "confidence": 0.74,
+      "deductions": [
+        {
+          "item": "意图识别错误",
+          "deduction": -5,
+          "reason": "商家软性推脱后未做追进或替代处理。"
+        }
+      ]
+    },
+    "total_score": 17,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系",
+      "边界case，建议人工复核"
+    ],
+    "summary": "触达10分，效果2分，话术5分。"
+  }
+]

@@ -1,0 +1,2 @@
+plan_key,diagnose_task_id,notify_task_id,status,content,shop_id,call_phone,record_url
+sign_up_growth,diag-001,notify-001,sent,"{""content"":[{""role"":""user"",""text"":""我现在不方便接电话""},{""role"":""assistant"",""text"":""好的，我晚点再联系您。""}]}",12345,13800138000,https://tosv.byted.org/audio.wav

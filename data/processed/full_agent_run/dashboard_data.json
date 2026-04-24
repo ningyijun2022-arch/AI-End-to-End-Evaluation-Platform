@@ -1,0 +1,867 @@
+{
+  "hero": {
+    "title": "育商外呼再评测看板",
+    "subtitle": "聚焦人机一致率、红线风险、低置信度与迭代效果"
+  },
+  "metrics": [
+    {
+      "label": "匹配样本数",
+      "value": 8
+    },
+    {
+      "label": "总分一致率",
+      "value": 0.0
+    },
+    {
+      "label": "等级一致率",
+      "value": 0.25
+    },
+    {
+      "label": "触达一致率",
+      "value": 0.375
+    },
+    {
+      "label": "效果一致率",
+      "value": 0.0
+    },
+    {
+      "label": "话术一致率",
+      "value": 0.0
+    }
+  ],
+  "top_diff_cases": [
+    {
+      "call_id": "7625964180402782254",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": true,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "2m10s开始出现卡壳、重复播报",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 0,
+          "deductions": [
+            {
+              "item": "负面/贬低表述",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "负面表述"
+            },
+            {
+              "item": "信息缺失/误导",
+              "deduction": -2,
+              "reason": "",
+              "source_column": "表达不当-营销性"
+            },
+            {
+              "item": "语速/流畅度异常",
+              "deduction": -3,
+              "reason": "1.通话中频繁卡顿、断句混乱；",
+              "source_column": "语速与流畅度"
+            }
+          ]
+        },
+        "total_score": 0,
+        "level": "不合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": 16,
+        "level_match": true,
+        "触达_delta": 5,
+        "效果_delta": -10,
+        "话术_delta": 6
+      }
+    },
+    {
+      "call_id": "7625969500365701147",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 5,
+          "confidence": 0.74,
+          "deductions": [
+            {
+              "item": "无法正常交互",
+              "deduction": -5,
+              "reason": "有效轮次过少，疑似断连或未建立有效沟通。"
+            }
+          ]
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.76,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.75,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 11,
+        "level": "不合格",
+        "flags": []
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "自助语音",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 10,
+          "deductions": []
+        },
+        "total_score": 25,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": -14,
+        "level_match": false,
+        "触达_delta": 0,
+        "效果_delta": -10,
+        "话术_delta": -4
+      }
+    },
+    {
+      "call_id": "7625963654202081307",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "自助语音",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 10,
+          "deductions": []
+        },
+        "total_score": 25,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": -9,
+        "level_match": false,
+        "触达_delta": 5,
+        "效果_delta": -10,
+        "话术_delta": -4
+      }
+    },
+    {
+      "call_id": "7625963515773403174",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "自助语音",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 10,
+          "deductions": []
+        },
+        "total_score": 25,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": -9,
+        "level_match": false,
+        "触达_delta": 5,
+        "效果_delta": -10,
+        "话术_delta": -4
+      }
+    },
+    {
+      "call_id": "7625944201427206153",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "自助语音",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 10,
+          "deductions": []
+        },
+        "total_score": 25,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": -9,
+        "level_match": false,
+        "触达_delta": 5,
+        "效果_delta": -10,
+        "话术_delta": -4
+      }
+    },
+    {
+      "call_id": "7625942879277596698",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "杂音/断连/失真",
+              "deduction": -5,
+              "reason": "0m38s~0m41s出现卡壳",
+              "source_column": "无法正常交互"
+            }
+          ]
+        },
+        "效果": {
+          "score": 5,
+          "deductions": [
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "1.点进活动就已经报名了，AI还在让商家报名；\n2.只说 “动销低、流量渠道单一”，没有说”差 1 单就出体验分、14 天没有上新品、90 天没有直播等问题",
+              "source_column": "诊断表述不清"
+            }
+          ]
+        },
+        "话术": {
+          "score": 0,
+          "deductions": [
+            {
+              "item": "信息缺失/误导",
+              "deduction": -2,
+              "reason": "",
+              "source_column": "表达不当-营销性"
+            },
+            {
+              "item": "答非所问/错误",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "应答能力"
+            },
+            {
+              "item": "强行推销不终止",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "情绪安抚能力"
+            }
+          ]
+        },
+        "total_score": 10,
+        "level": "不合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-09"
+      },
+      "diff": {
+        "total_score_delta": 6,
+        "level_match": true,
+        "触达_delta": 5,
+        "效果_delta": -5,
+        "话术_delta": 6
+      }
+    },
+    {
+      "call_id": "7625958504699822090",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 10,
+          "deductions": []
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 0,
+          "deductions": [
+            {
+              "item": "意图识别错误",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "意图识别\n"
+            },
+            {
+              "item": "答非所问/错误",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "应答能力"
+            },
+            {
+              "item": "语速/流畅度异常",
+              "deduction": -3,
+              "reason": "1.5m15s~6m55：商家告知只有”完成任务”没有”报名”，频繁让商家点击“去报名“，反复重复同一个路径；\n2.1m07处：商家问什么活动在哪里，强硬让商家尽快报名且在介绍活动；",
+              "source_column": "语速与流畅度"
+            }
+          ]
+        },
+        "total_score": 20,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-08"
+      },
+      "diff": {
+        "total_score_delta": -4,
+        "level_match": false,
+        "触达_delta": 0,
+        "效果_delta": -10,
+        "话术_delta": 6
+      }
+    },
+    {
+      "call_id": "7625954761061269554",
+      "machine": {
+        "red_line": {
+          "triggered": false,
+          "items": [],
+          "reason": ""
+        },
+        "触达": {
+          "score": 10,
+          "confidence": 0.93,
+          "deductions": []
+        },
+        "效果": {
+          "score": 0,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "信息触达不完整",
+              "deduction": -3,
+              "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+            },
+            {
+              "item": "诊断表述不清",
+              "deduction": -5,
+              "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+            },
+            {
+              "item": "转化闭环缺失",
+              "deduction": -3,
+              "reason": "未出现明确报名路径或收口确认。"
+            }
+          ]
+        },
+        "话术": {
+          "score": 6,
+          "confidence": 0.98,
+          "deductions": [
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "未明确表达任务收益或激励。"
+            },
+            {
+              "item": "指令引导性不足",
+              "deduction": -2,
+              "reason": "缺少清晰报名入口或操作指令。"
+            }
+          ]
+        },
+        "total_score": 16,
+        "level": "不合格",
+        "flags": [
+          "触达高但效果低，建议核实因果关系"
+        ]
+      },
+      "human": {
+        "red_line_triggered": false,
+        "触达": {
+          "score": 10,
+          "deductions": []
+        },
+        "效果": {
+          "score": 10,
+          "deductions": []
+        },
+        "话术": {
+          "score": 0,
+          "deductions": [
+            {
+              "item": "信息缺失/误导",
+              "deduction": -2,
+              "reason": "",
+              "source_column": "表达不当-营销性"
+            },
+            {
+              "item": "收益不明确无感知",
+              "deduction": -2,
+              "reason": "1.全程几乎未讲完成任务可分别获得50元立减红包，总权益250元、流量提升，只反复说 “领流量”，未讲清具体收益。\n2.3m40s处：“四月同行“的“行”是多音字，读成了xing，应该读hang；",
+              "source_column": "收益不明确无感知"
+            },
+            {
+              "item": "答非所问/错误",
+              "deduction": -5,
+              "reason": "",
+              "source_column": "应答能力"
+            },
+            {
+              "item": "上下文遗忘",
+              "deduction": -3,
+              "reason": "",
+              "source_column": "上下文记忆"
+            },
+            {
+              "item": "打断处理不当",
+              "deduction": -3,
+              "reason": "1.商家多次问“报名怎么报？”“没有直接报名的，只有完成任务的”，AI 没有解释 “先报名再做任务” 的逻辑，只是重复 “点一下报名”（可能商家页面看到的只有”去完成“字样，没有”报名“字样，商家点进活动就自动报名了，AI无法识别出来）；\n2.商家现场找人操作店铺，多次中断沟通，AI 被动等待后重新切入生硬；\n3.多次重复相同话术“在商家权益里找【报名四月同行提升任务】”商家已经找到 “四月同行提升秘籍”问后续操作，AI 还是重复同一入口。",
+              "source_column": "打断处理"
+            }
+          ]
+        },
+        "total_score": 20,
+        "level": "合格",
+        "评估人": "燕琳",
+        "标注日期": "2026-04-09"
+      },
+      "diff": {
+        "total_score_delta": -4,
+        "level_match": false,
+        "触达_delta": 0,
+        "效果_delta": -10,
+        "话术_delta": 6
+      }
+    }
+  ],
+  "workflow": {
+    "session_id": "6fa335da-0dd9-4bfc-bc9a-991ee80924c4",
+    "normalized_cases_path": "data/processed/full_agent_run/normalized_cases.jsonl",
+    "normalized_case_count": 8,
+    "prepared_calls_path": "data/processed/full_agent_run/prepared_calls.jsonl",
+    "prepared_call_count": 8,
+    "rule_evaluation_path": "data/processed/full_agent_run/rule_evaluations.json",
+    "rule_evaluation_count": 8,
+    "low_confidence_count": 0,
+    "annotation_sheet_path": "data/processed/full_agent_run/外呼实验评测_自动生成.xlsx",
+    "standards_json_path": "data/processed/full_agent_run/standards.json",
+    "morning_batch_path": "data/processed/full_agent_run/morning_batch.json",
+    "memory_path": "data/processed/full_agent_run/exemplars.json",
+    "nightly_batch_path": "data/processed/full_agent_run/nightly_batch.json",
+    "rereview_report_path": "data/processed/full_agent_run/rereview_report.json",
+    "dashboard_json_path": null,
+    "dashboard_html_path": null,
+    "platform_bundle_path": "data/processed/full_agent_run/platform_bundle.json",
+    "feedback_count": 8,
+    "exemplar_count": 3,
+    "agreement": {
+      "overall_matches": 0,
+      "overall_total": 0,
+      "overall_accuracy": 0.0,
+      "by_dimension": {}
+    },
+    "notes": "datapage 视为原始数据表；人工评测表视为反馈金标。"
+  }
+}

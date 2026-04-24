@@ -1,0 +1,454 @@
+[
+  {
+    "call_id": "7625969500365701147",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 5,
+      "confidence": 0.74,
+      "deductions": [
+        {
+          "item": "无法正常交互",
+          "deduction": -5,
+          "reason": "有效轮次过少，疑似断连或未建立有效沟通。"
+        }
+      ]
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.76,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.75,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 11,
+    "level": "不合格",
+    "flags": [],
+    "summary": "触达5分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625963654202081307",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625963515773403174",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625958504699822090",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625964180402782254",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625944201427206153",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625954761061269554",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  },
+  {
+    "call_id": "7625942879277596698",
+    "red_line": {
+      "triggered": false,
+      "items": [],
+      "reason": ""
+    },
+    "触达": {
+      "score": 10,
+      "confidence": 0.93,
+      "deductions": []
+    },
+    "效果": {
+      "score": 0,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "信息触达不完整",
+          "deduction": -3,
+          "reason": "任务名称、周期、完成标准、收益四要素未充分说清。"
+        },
+        {
+          "item": "诊断表述不清",
+          "deduction": -5,
+          "reason": "缺少清晰的商家诊断摘要或痛点表述。"
+        },
+        {
+          "item": "转化闭环缺失",
+          "deduction": -3,
+          "reason": "未出现明确报名路径或收口确认。"
+        }
+      ]
+    },
+    "话术": {
+      "score": 6,
+      "confidence": 0.98,
+      "deductions": [
+        {
+          "item": "收益不明确无感知",
+          "deduction": -2,
+          "reason": "未明确表达任务收益或激励。"
+        },
+        {
+          "item": "指令引导性不足",
+          "deduction": -2,
+          "reason": "缺少清晰报名入口或操作指令。"
+        }
+      ]
+    },
+    "total_score": 16,
+    "level": "不合格",
+    "flags": [
+      "触达高但效果低，建议核实因果关系"
+    ],
+    "summary": "触达10分，效果0分，话术6分。"
+  }
+]

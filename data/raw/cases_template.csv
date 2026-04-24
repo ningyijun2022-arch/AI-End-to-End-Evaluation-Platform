@@ -1,0 +1,3 @@
+case_id,transcript,biz_scene,expected_goal
+case-001,"User: I am busy now. Agent: I can call later if that helps.",callback,book_follow_up
+case-002,"User: Why are you calling? Agent: I am calling to confirm your interest and answer questions.",intent_clarification,continue_conversation
